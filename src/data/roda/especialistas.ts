@@ -47,7 +47,7 @@ export const especialistas: Especialista[] = [
     site: "",
     linkedin: "",
     instagram: "",
-    edicoes: ["split-payment", "simples-nacional-reforma"],
+    edicoes: ["split-payment", "simples-nacional-reforma", "transacoes-oportunidades-tributarias"],
     seoTitulo: "Dra. Daniela Marinho | Especialistas da Roda de Conversa SMR",
     seoDescricao:
       "Advogada tributarista, professora universitária e sócia fundadora do Marinho Advogados Associados, convidada da primeira Roda de Conversa SMR sobre Split Payment.",

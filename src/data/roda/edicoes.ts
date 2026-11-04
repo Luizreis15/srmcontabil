@@ -1,6 +1,7 @@
 import type { Edicao } from "./types";
 import retratos from "@/assets/roda-legado-retratos-limpos.png";
 import giuliano from "@/assets/roda-giuliano.png";
+import daniela from "@/assets/roda-daniela.png";
 
 
 export const edicoes: Edicao[] = [
@@ -287,11 +288,50 @@ export const edicoes: Edicao[] = [
     seoDescricao: "22 de outubro, às 16h, online e gratuito: Dr. Giuliano Di Ramo explica o que muda, os impactos e como sua empresa pode se preparar para o fim da escala 6x1.",
     publicadoEm: null,
   },
+  {
+    titulo: "Transações e oportunidades tributárias",
+    slug: "transacoes-oportunidades-tributarias",
+    numero: 7,
+    tema: "Transações e oportunidades tributárias",
+    resumo: "Transações internacionais, oportunidades tributárias e abertura de empresas no exterior: o que observar, quais os riscos e como agir com mais segurança.",
+    descricao: "Roda de Conversa SMR com a Dra. Daniela Marinho, da Marinho Advogados Associados, sobre transações, oportunidades tributárias e abertura de empresas no exterior.",
+    dataISO: "2026-11-05T16:00:00-03:00",
+    horario: "16h",
+    formato: "Online",
+    plataforma: "Transmissão online",
+    status: "inscricoes-abertas",
+    participantes: null,
+    imagemCapa: daniela,
+    thumbnail: null,
+    youtubeId: "",
+    statusVideo: "em-preparacao",
+    linkInscricao: "",
+    typeformAvaliacao: "",
+    aprendizados: [
+      { titulo: "A estrutura tributária", descricao: "Como a operação é organizada e tributada." },
+      { titulo: "Obrigações legais e fiscais", descricao: "O que precisa ser cumprido em cada etapa." },
+      { titulo: "Custos, riscos e oportunidades", descricao: "O que é real na conta antes de decidir." },
+    ],
+    perguntasFrequentes: [
+      { pergunta: "A participação é gratuita?", resposta: "Sim. A Roda de Conversa SMR é gratuita; basta fazer a inscrição." },
+      { pergunta: "Onde acontece o encontro?", resposta: "É 100% online. Após a inscrição, você recebe as informações de acesso." },
+      { pergunta: "Para quem é esta conversa?", resposta: "Para empresários e gestores que avaliam transações internacionais ou a abertura de uma empresa no exterior." },
+      { pergunta: "Posso fazer perguntas à convidada?", resposta: "Sim. A Roda de Conversa tem espaço para dúvidas durante o encontro." },
+      { pergunta: "Haverá gravação?", resposta: "Quando a gravação for publicada, ela ficará disponível no acervo da Roda de Conversa." },
+    ],
+    materiais: [],
+    convidados: ["daniela-marinho"],
+    categoria: "Tributário",
+    tags: ["Transações internacionais", "Empresa no exterior", "Planejamento tributário"],
+    seoTitulo: "Transações e oportunidades tributárias | 7ª Roda de Conversa SMR",
+    seoDescricao: "05/11, quinta, às 16h, online e gratuito: a Dra. Daniela Marinho fala sobre transações, oportunidades tributárias e abertura de empresas no exterior.",
+    publicadoEm: null,
+  },
 ];
 
 // Sem horário de término divulgado: o encontro passa ao acervo no dia seguinte.
-export const RODA_EVENTO_FIM_ISO = "2026-10-23T00:00:00-03:00";
-const edicaoAtualSlug = "fim-escala-6x1-na-pratica";
+export const RODA_EVENTO_FIM_ISO = "2026-11-06T00:00:00-03:00";
+const edicaoAtualSlug = "transacoes-oportunidades-tributarias";
 
 export const rodaEventoEncerrado = (agora = Date.now()) =>
   agora >= new Date(RODA_EVENTO_FIM_ISO).getTime();
