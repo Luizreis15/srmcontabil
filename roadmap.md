@@ -26,3 +26,5 @@
 - [x] Conferir a nova abertura e a inscrição em celular pequeno, celular padrão e computador.
 - [x] 6ª Roda (22/10, 16h, Dr. Giuliano Di Ramo): abertura premium, conteúdo, formulário, FAQ; 5ª edição no acervo.
 - [ ] Link do YouTube da 5ª edição "Da Empresa ao Legado" — aguardando o cliente.
+- [x] Página da 7ª Roda "Transações e oportunidades tributárias" (05/11, 16h, Dra. Daniela Marinho) e 6ª edição movida ao acervo.
+- [ ] Link do YouTube da 6ª edição (Dr. Giuliano) — aguardando o cliente.

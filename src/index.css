@@ -770,7 +770,8 @@
   .tx-wave-1 { width: 160%; height: 90%; right: -90%; top: -30%; background: radial-gradient(ellipse at 30% 60%, hsl(var(--primary) / .45), transparent 60%); animation: tx-drift 14s ease-in-out infinite; }
   .tx-wave-2 { width: 120%; height: 60%; left: -60%; bottom: -25%; border-color: hsl(var(--secondary) / .25); animation: tx-drift 18s ease-in-out infinite reverse; }
   .tx-dots { position: absolute; top: 1.25rem; right: 1.25rem; width: 120px; height: 72px; background-image: radial-gradient(hsl(var(--primary-foreground) / .55) 1.5px, transparent 1.6px); background-size: 18px 18px; }
-  .tx-headline { font-size: clamp(2rem, 9.2vw, 4.2rem); }
+  .tx-hero .escala-stage > * { min-width: 0; }
+  .tx-headline { font-size: clamp(1.6rem, 7.4vw, 4.2rem); overflow-wrap: anywhere; }
   .tx-portrait { height: 400px; }
   .tx-globe { position: absolute; bottom: 14%; width: 320px; height: 320px; filter: drop-shadow(0 0 40px hsl(var(--primary) / .7)); }
   .tx-globe-lines { transform-origin: 200px 200px; animation: tx-spin 40s linear infinite; }

@@ -24,6 +24,7 @@ export default defineConfig({
         main: path.resolve(__dirname, "index.html"),
         roda: path.resolve(__dirname, "roda-de-conversa/index.html"),
         rodaEscala: path.resolve(__dirname, "roda-de-conversa/fim-escala-6x1-na-pratica/index.html"),
+        rodaTransacoes: path.resolve(__dirname, "roda-de-conversa/transacoes-oportunidades-tributarias/index.html"),
       },
     },
   },

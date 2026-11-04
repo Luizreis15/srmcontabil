@@ -260,7 +260,7 @@ export const edicoes: Edicao[] = [
     horario: "16h",
     formato: "Online",
     plataforma: "Transmissão online",
-    status: "inscricoes-abertas",
+    status: "realizado",
     participantes: null,
     imagemCapa: giuliano,
     thumbnail: null,
