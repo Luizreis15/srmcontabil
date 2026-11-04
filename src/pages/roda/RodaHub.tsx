@@ -2,15 +2,15 @@ import { Link } from "react-router-dom";
 import { ArrowRight } from "lucide-react";
 import { Seo } from "@/components/roda/Seo";
 import { SectionHeading } from "@/components/roda/SectionHeading";
-import { EscalaPraticaHero } from "@/components/roda/EscalaPraticaHero";
-import { EscalaPraticaConteudo } from "@/components/roda/EscalaPraticaConteudo";
+import { TransacoesHero } from "@/components/roda/TransacoesHero";
+import { TransacoesConteudo } from "@/components/roda/TransacoesConteudo";
 import { AcervoEdicoes } from "@/components/roda/AcervoEdicoes";
 import { FormSugestaoTema } from "@/components/roda/FormSugestaoTema";
 import { rodaConfig } from "@/data/roda/config";
 import { getEdicao } from "@/data/roda/edicoes";
 import { useRodaEventState } from "@/hooks/useRodaEventState";
 
-const EVENTO_SLUG = "fim-escala-6x1-na-pratica";
+const EVENTO_SLUG = "transacoes-oportunidades-tributarias";
 
 const RodaHub = () => {
   const { encerrado, agora } = useRodaEventState();
@@ -30,16 +30,16 @@ const RodaHub = () => {
       : "https://schema.org/EventScheduled",
     location: { "@type": "VirtualLocation", url: `${rodaConfig.siteUrl}${path}` },
     organizer: { "@type": "Organization", name: "SMR Assessoria", url: rodaConfig.siteUrl },
-    performer: { "@type": "Person", name: "Dr. Giuliano Tovo Di Ramo" },
+    performer: { "@type": "Person", name: "Dra. Daniela Marinho" },
   };
 
   return (
     <div className="roda-legado-page">
-      <Seo titulo={edicao.seoTitulo} descricao={edicao.seoDescricao} path={path} jsonLd={jsonLd} imagem={edicao.slug === "fim-escala-6x1-na-pratica" ? `${rodaConfig.siteUrl}/og/roda-fim-escala-6x1.jpg` : undefined} />
+      <Seo titulo={edicao.seoTitulo} descricao={edicao.seoDescricao} path={path} jsonLd={jsonLd} imagem={`${rodaConfig.siteUrl}/og/roda-transacoes-tributarias.jpg`} />
 
-      {edicao.dataISO ? <EscalaPraticaHero id="proxima-edicao" encerrado={encerrado} dataISO={edicao.dataISO} /> : null}
+      {edicao.dataISO ? <TransacoesHero id="proxima-edicao" encerrado={encerrado} dataISO={edicao.dataISO} /> : null}
 
-      <EscalaPraticaConteudo encerrado={encerrado} />
+      <TransacoesConteudo encerrado={encerrado} />
 
       <section id="edicoes" className="roda-section scroll-mt-24 bg-secondary">
         <div className="mx-auto max-w-7xl">

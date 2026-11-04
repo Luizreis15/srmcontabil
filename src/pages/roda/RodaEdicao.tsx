@@ -29,6 +29,8 @@ import { useRodaEventState } from "@/hooks/useRodaEventState";
 import { LegadoHero } from "@/components/roda/LegadoHero";
 import { EscalaPraticaHero } from "@/components/roda/EscalaPraticaHero";
 import { EscalaPraticaConteudo } from "@/components/roda/EscalaPraticaConteudo";
+import { TransacoesHero } from "@/components/roda/TransacoesHero";
+import { TransacoesConteudo } from "@/components/roda/TransacoesConteudo";
 
 const RodaEdicao = () => {
   const { slug = "" } = useParams();
@@ -70,6 +72,21 @@ const RodaEdicao = () => {
     },
     performer: convidados.map((c) => ({ "@type": "Person", name: c?.nome })),
   };
+
+  if (edicao.slug === "transacoes-oportunidades-tributarias") {
+    return (
+      <div className="roda-legado-page">
+        <Seo titulo={edicao.seoTitulo} descricao={edicao.seoDescricao} path={path} tipo="article" jsonLd={jsonLd} imagem={`${rodaConfig.siteUrl}/og/roda-transacoes-tributarias.jpg`} />
+        {edicao.dataISO ? <TransacoesHero encerrado={eventoEncerrado} dataISO={edicao.dataISO} /> : null}
+        <TransacoesConteudo encerrado={eventoEncerrado} />
+        <section className="roda-section pt-0">
+          <div className="max-w-4xl mx-auto">
+            <ShareButtons url={path} titulo={edicao.seoTitulo} contexto={edicao.slug} />
+          </div>
+        </section>
+      </div>
+    );
+  }
 
   if (edicaoEscala) {
     return (
