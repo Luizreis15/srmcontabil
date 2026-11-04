@@ -765,6 +765,25 @@
   .escala-form-card { border-radius: 1rem; padding: 1.25rem; background: hsl(var(--background)); color: hsl(var(--foreground)); box-shadow: 0 30px 60px -30px hsl(var(--navy-deep) / .8); }
   @media (min-width: 640px) { .escala-form-card { padding: 2rem; } }
 
+  .tx-hero { background: linear-gradient(160deg, hsl(var(--navy-deep)) 0%, hsl(var(--navy-deep)) 40%, hsl(var(--primary) / .75) 100%); }
+  .tx-wave { position: absolute; border-radius: 50%; border: 1px solid hsl(var(--primary-foreground) / .18); }
+  .tx-wave-1 { width: 160%; height: 90%; right: -90%; top: -30%; background: radial-gradient(ellipse at 30% 60%, hsl(var(--primary) / .45), transparent 60%); animation: tx-drift 14s ease-in-out infinite; }
+  .tx-wave-2 { width: 120%; height: 60%; left: -60%; bottom: -25%; border-color: hsl(var(--secondary) / .25); animation: tx-drift 18s ease-in-out infinite reverse; }
+  .tx-dots { position: absolute; top: 1.25rem; right: 1.25rem; width: 120px; height: 72px; background-image: radial-gradient(hsl(var(--primary-foreground) / .55) 1.5px, transparent 1.6px); background-size: 18px 18px; }
+  .tx-headline { font-size: clamp(2rem, 9.2vw, 4.2rem); }
+  .tx-portrait { height: 400px; }
+  .tx-globe { position: absolute; bottom: 14%; width: 320px; height: 320px; filter: drop-shadow(0 0 40px hsl(var(--primary) / .7)); }
+  .tx-globe-lines { transform-origin: 200px 200px; animation: tx-spin 40s linear infinite; }
+  .tx-arcs path { stroke-dasharray: 6 10; animation: tx-dash 3s linear infinite; opacity: .8; }
+  .tx-node { animation: escala-pulse 2.4s ease-in-out infinite; }
+  @media (min-width: 768px) {
+    .tx-portrait { height: 620px; }
+    .tx-globe { width: 520px; height: 520px; bottom: 10%; }
+  }
+  @keyframes tx-spin { to { transform: rotate(360deg); } }
+  @keyframes tx-dash { to { stroke-dashoffset: -32; } }
+  @keyframes tx-drift { 0%, 100% { transform: translate(0, 0); } 50% { transform: translate(-3%, 4%); } }
+  @media (prefers-reduced-motion: reduce) { .tx-wave, .tx-globe-lines, .tx-arcs path, .tx-node { animation: none; } }
   @keyframes escala-shine { to { background-position: 200% center; } }
   @keyframes escala-beam { 0% { transform: translateY(-30%) rotate(18deg); opacity: 0; } 50% { opacity: 1; } 100% { transform: translateY(30%) rotate(18deg); opacity: 0; } }
   @keyframes escala-pulse { 0%, 100% { opacity: .7; } 50% { opacity: 1; } }
