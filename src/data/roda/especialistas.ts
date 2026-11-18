@@ -3,6 +3,7 @@ import danielaFoto from "@/assets/daniela-marinho.webp";
 import leandroFoto from "@/assets/drleandro.jpg.asset.json";
 import mariaFoto from "@/assets/roda-maria-limpa.png";
 import giulianoFoto from "@/assets/roda-giuliano.png";
+import luizFoto from "@/assets/roda-luiz.png";
 
 export const especialistas: Especialista[] = [
   {
@@ -134,6 +135,27 @@ export const especialistas: Especialista[] = [
     edicoes: ["fim-escala-6x1-na-pratica"],
     seoTitulo: "Dr. Giuliano Tovo Di Ramo | Roda de Conversa SMR",
     seoDescricao: "Dr. Giuliano Tovo Di Ramo, advogado trabalhista empresarial, convidado da Roda de Conversa SMR sobre o fim da escala 6x1.",
+  },
+  {
+    nome: "Dr. Luiz Otávio Benedito",
+    slug: "luiz-otavio-benedito",
+    foto: luizFoto,
+    cargo: "Advogado",
+    empresa: "Marinho Advogados Associados",
+    minicurriculo: "Advogado da Marinho Advogados Associados, convidado da Roda de Conversa SMR sobre holdings, aluguéis e a Reforma Tributária.",
+    formacao: [],
+    experiencia: [],
+    areasAtuacao: ["Holdings", "Reforma Tributária"],
+    temas: ["Holdings", "Aluguel"],
+    autorizadoPublicarContatos: false,
+    email: "",
+    whatsapp: "",
+    site: "",
+    linkedin: "",
+    instagram: "",
+    edicoes: ["holdings-aluguel-reforma-tributaria"],
+    seoTitulo: "Dr. Luiz Otávio Benedito | Roda de Conversa SMR",
+    seoDescricao: "Dr. Luiz Otávio Benedito, advogado da Marinho Advogados, convidado da Roda de Conversa SMR sobre holdings e aluguel.",
   },
 ];
 

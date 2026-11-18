@@ -785,6 +785,12 @@
   @keyframes tx-dash { to { stroke-dashoffset: -32; } }
   @keyframes tx-drift { 0%, 100% { transform: translate(0, 0); } 50% { transform: translate(-3%, 4%); } }
   @media (prefers-reduced-motion: reduce) { .tx-wave, .tx-globe-lines, .tx-arcs path, .tx-node { animation: none; } }
+  .hd-portrait { height: 380px; align-items: center; }
+  .hd-photo { position: relative; width: 78%; max-width: 330px; aspect-ratio: 329 / 390; border-radius: 1.5rem; overflow: hidden; border: 1px solid hsl(var(--primary-foreground) / .3); box-shadow: 0 30px 60px -20px hsl(var(--navy-deep) / .8), 0 0 0 8px hsl(var(--primary-foreground) / .06); animation: legado-photo .9s ease-out both; }
+  .hd-photo img { width: 100%; height: 100%; object-fit: cover; mask-image: none !important; filter: none !important; animation: none !important; }
+  .hd-portrait .escala-name { left: 50%; transform: translateX(-50%); white-space: nowrap; }
+  .hd-note { display: inline-flex; width: fit-content; border-radius: .6rem; padding: .45rem .8rem; font-size: .82rem; font-weight: 700; background: hsl(var(--primary-foreground) / .12); border: 1px solid hsl(var(--primary-foreground) / .25); }
+  @media (min-width: 768px) { .hd-portrait { height: 600px; } .hd-photo { max-width: 420px; } .hd-portrait .escala-name { left: 0; transform: none; } }
   @keyframes escala-shine { to { background-position: 200% center; } }
   @keyframes escala-beam { 0% { transform: translateY(-30%) rotate(18deg); opacity: 0; } 50% { opacity: 1; } 100% { transform: translateY(30%) rotate(18deg); opacity: 0; } }
   @keyframes escala-pulse { 0%, 100% { opacity: .7; } 50% { opacity: 1; } }

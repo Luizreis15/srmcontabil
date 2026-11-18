@@ -2,15 +2,15 @@ import { Link } from "react-router-dom";
 import { ArrowRight } from "lucide-react";
 import { Seo } from "@/components/roda/Seo";
 import { SectionHeading } from "@/components/roda/SectionHeading";
-import { TransacoesHero } from "@/components/roda/TransacoesHero";
-import { TransacoesConteudo } from "@/components/roda/TransacoesConteudo";
+import { HoldingsHero } from "@/components/roda/HoldingsHero";
+import { HoldingsConteudo } from "@/components/roda/HoldingsConteudo";
 import { AcervoEdicoes } from "@/components/roda/AcervoEdicoes";
 import { FormSugestaoTema } from "@/components/roda/FormSugestaoTema";
 import { rodaConfig } from "@/data/roda/config";
 import { getEdicao } from "@/data/roda/edicoes";
 import { useRodaEventState } from "@/hooks/useRodaEventState";
 
-const EVENTO_SLUG = "transacoes-oportunidades-tributarias";
+const EVENTO_SLUG = "holdings-aluguel-reforma-tributaria";
 
 const RodaHub = () => {
   const { encerrado, agora } = useRodaEventState();
@@ -30,16 +30,16 @@ const RodaHub = () => {
       : "https://schema.org/EventScheduled",
     location: { "@type": "VirtualLocation", url: `${rodaConfig.siteUrl}${path}` },
     organizer: { "@type": "Organization", name: "SMR Assessoria", url: rodaConfig.siteUrl },
-    performer: { "@type": "Person", name: "Dra. Daniela Marinho" },
+    performer: { "@type": "Person", name: "Dr. Luiz Otávio Benedito" },
   };
 
   return (
     <div className="roda-legado-page">
-      <Seo titulo={edicao.seoTitulo} descricao={edicao.seoDescricao} path={path} jsonLd={jsonLd} imagem={`${rodaConfig.siteUrl}/og/roda-transacoes-tributarias.jpg`} />
+      <Seo titulo={edicao.seoTitulo} descricao={edicao.seoDescricao} path={path} jsonLd={jsonLd} imagem={`${rodaConfig.siteUrl}/og/roda-holdings-aluguel.jpg`} />
 
-      {edicao.dataISO ? <TransacoesHero id="proxima-edicao" encerrado={encerrado} dataISO={edicao.dataISO} /> : null}
+      {edicao.dataISO ? <HoldingsHero id="proxima-edicao" encerrado={encerrado} dataISO={edicao.dataISO} /> : null}
 
-      <TransacoesConteudo encerrado={encerrado} />
+      <HoldingsConteudo encerrado={encerrado} />
 
       <section id="edicoes" className="roda-section scroll-mt-24 bg-secondary">
         <div className="mx-auto max-w-7xl">

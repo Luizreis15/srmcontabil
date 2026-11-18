@@ -2,6 +2,7 @@ import type { Edicao } from "./types";
 import retratos from "@/assets/roda-legado-retratos-limpos.png";
 import giuliano from "@/assets/roda-giuliano.png";
 import daniela from "@/assets/roda-daniela.png";
+import luiz from "@/assets/roda-luiz.png";
 
 
 export const edicoes: Edicao[] = [
@@ -299,7 +300,7 @@ export const edicoes: Edicao[] = [
     horario: "16h",
     formato: "Online",
     plataforma: "Transmissão online",
-    status: "inscricoes-abertas",
+    status: "realizado",
     participantes: null,
     imagemCapa: daniela,
     thumbnail: null,
@@ -327,11 +328,49 @@ export const edicoes: Edicao[] = [
     seoDescricao: "05/11, quinta, às 16h, online e gratuito: a Dra. Daniela Marinho fala sobre transações, oportunidades tributárias e abertura de empresas no exterior.",
     publicadoEm: null,
   },
+  {
+    titulo: "Holdings e aluguel: o que muda com a Reforma Tributária?",
+    slug: "holdings-aluguel-reforma-tributaria",
+    numero: 8,
+    tema: "Holdings e aluguel",
+    resumo: "As holdings continuam vantajosas para o planejamento tributário e sucessório? E quais são os impactos da Reforma Tributária sobre os aluguéis?",
+    descricao: "Roda de Conversa SMR com o Dr. Luiz Otávio Benedito, da Marinho Advogados, sobre holdings, aluguéis e a Reforma Tributária.",
+    dataISO: "2026-11-19T15:00:00-03:00",
+    horario: "15h",
+    formato: "Online",
+    plataforma: "Transmissão online",
+    status: "inscricoes-abertas",
+    participantes: null,
+    imagemCapa: luiz,
+    thumbnail: null,
+    youtubeId: "",
+    statusVideo: "em-preparacao",
+    linkInscricao: "",
+    typeformAvaliacao: "",
+    aprendizados: [
+      { titulo: "Holdings", descricao: "Se continuam vantajosas no planejamento tributário e sucessório." },
+      { titulo: "Aluguéis", descricao: "Os impactos da Reforma Tributária sobre a renda de aluguel." },
+    ],
+    perguntasFrequentes: [
+      { pergunta: "A participação é gratuita?", resposta: "Sim. A Roda de Conversa SMR é gratuita; basta fazer a inscrição." },
+      { pergunta: "Qual o horário?", resposta: "Quinta-feira, 19 de novembro, às 15h. Por causa do feriado, começaremos 1 hora mais cedo que o habitual." },
+      { pergunta: "Onde acontece o encontro?", resposta: "É 100% online. Após a inscrição, você recebe as informações de acesso." },
+      { pergunta: "Para quem é esta conversa?", resposta: "Para empresários e proprietários de imóveis que têm ou avaliam uma holding, ou que recebem aluguéis." },
+      { pergunta: "Haverá gravação?", resposta: "Quando a gravação for publicada, ela ficará disponível no acervo da Roda de Conversa." },
+    ],
+    materiais: [],
+    convidados: ["luiz-otavio-benedito"],
+    categoria: "Tributário",
+    tags: ["Holdings", "Aluguel", "Reforma Tributária"],
+    seoTitulo: "Holdings e aluguel | 8ª Roda de Conversa SMR",
+    seoDescricao: "19/11, quinta, às 15h, online e gratuito: o Dr. Luiz Otávio Benedito explica o que muda para holdings e aluguéis com a Reforma Tributária.",
+    publicadoEm: null,
+  },
 ];
 
 // Sem horário de término divulgado: o encontro passa ao acervo no dia seguinte.
-export const RODA_EVENTO_FIM_ISO = "2026-11-06T00:00:00-03:00";
-const edicaoAtualSlug = "transacoes-oportunidades-tributarias";
+export const RODA_EVENTO_FIM_ISO = "2026-11-20T00:00:00-03:00";
+const edicaoAtualSlug = "holdings-aluguel-reforma-tributaria";
 
 export const rodaEventoEncerrado = (agora = Date.now()) =>
   agora >= new Date(RODA_EVENTO_FIM_ISO).getTime();
