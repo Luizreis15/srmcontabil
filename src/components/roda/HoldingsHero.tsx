@@ -42,7 +42,7 @@ export function HoldingsHero({ encerrado, dataISO, id }: { encerrado: boolean; d
           </div>
           <div className="escala-name">
             <strong>Dr. Luiz Otávio Benedito</strong>
-            <span>Advogado · Marinho Advogados</span>
+            <span>Sócio · Marinho Advogados · Direito Empresarial</span>
           </div>
         </div>
 

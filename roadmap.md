@@ -29,5 +29,5 @@
 - [x] Página da 7ª Roda "Transações e oportunidades tributárias" (05/11, 16h, Dra. Daniela Marinho) e 6ª edição movida ao acervo.
 - [ ] Link do YouTube da 6ª edição (Dr. Giuliano) — aguardando o cliente.
 - [x] Página da 8ª Roda "Holdings e aluguel" (19/11, 15h, Dr. Luiz Otávio Benedito) e 7ª edição movida ao acervo.
-- [ ] Mini currículo do Dr. Luiz Otávio Benedito — aguardando o cliente.
+- [x] Mini currículo do Dr. Luiz Otávio Benedito.
 - [ ] Links do YouTube da 6ª e 7ª edições — aguardando o cliente.
