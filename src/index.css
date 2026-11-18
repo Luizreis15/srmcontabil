@@ -798,3 +798,5 @@
     .escala-beam, .escala-glow, .escala-6x1, .escala-copy, .escala-portrait img { animation: none; }
   }
 }
+
+.roda-legado-page .escala-countdown .text-gold { color: hsl(var(--primary-foreground)); }
