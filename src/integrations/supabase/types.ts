@@ -26,6 +26,7 @@ export type Database = {
           nota: number
           o_que_faltou: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           edicao_slug?: string | null
@@ -60,6 +61,7 @@ export type Database = {
           segmento: string | null
           whatsapp: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           edicao_slug?: string | null
@@ -92,6 +94,7 @@ export type Database = {
           tema: string
           whatsapp: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
@@ -123,6 +126,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
