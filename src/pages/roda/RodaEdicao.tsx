@@ -31,6 +31,8 @@ import { EscalaPraticaHero } from "@/components/roda/EscalaPraticaHero";
 import { EscalaPraticaConteudo } from "@/components/roda/EscalaPraticaConteudo";
 import { TransacoesHero } from "@/components/roda/TransacoesHero";
 import { TransacoesConteudo } from "@/components/roda/TransacoesConteudo";
+import { AlugueisHero } from "@/components/roda/AlugueisHero";
+import { AlugueisConteudo } from "@/components/roda/AlugueisConteudo";
 import { HoldingsHero } from "@/components/roda/HoldingsHero";
 import { HoldingsConteudo } from "@/components/roda/HoldingsConteudo";
 
@@ -74,6 +76,21 @@ const RodaEdicao = () => {
     },
     performer: convidados.map((c) => ({ "@type": "Person", name: c?.nome })),
   };
+
+  if (edicao.slug === "imoveis-alugados-2027") {
+    return (
+      <div className="roda-legado-page">
+        <Seo titulo={edicao.seoTitulo} descricao={edicao.seoDescricao} path={path} tipo="article" jsonLd={jsonLd} imagem={`${rodaConfig.siteUrl}/og/roda-imoveis-alugados.jpg`} />
+        {edicao.dataISO ? <AlugueisHero encerrado={eventoEncerrado} dataISO={edicao.dataISO} /> : null}
+        <AlugueisConteudo encerrado={eventoEncerrado} />
+        <section className="roda-section pt-0">
+          <div className="max-w-4xl mx-auto">
+            <ShareButtons url={path} titulo={edicao.seoTitulo} contexto={edicao.slug} />
+          </div>
+        </section>
+      </div>
+    );
+  }
 
   if (edicao.slug === "holdings-aluguel-reforma-tributaria") {
     return (

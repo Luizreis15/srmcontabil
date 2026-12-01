@@ -2,15 +2,15 @@ import { Link } from "react-router-dom";
 import { ArrowRight } from "lucide-react";
 import { Seo } from "@/components/roda/Seo";
 import { SectionHeading } from "@/components/roda/SectionHeading";
-import { HoldingsHero } from "@/components/roda/HoldingsHero";
-import { HoldingsConteudo } from "@/components/roda/HoldingsConteudo";
+import { AlugueisHero } from "@/components/roda/AlugueisHero";
+import { AlugueisConteudo } from "@/components/roda/AlugueisConteudo";
 import { AcervoEdicoes } from "@/components/roda/AcervoEdicoes";
 import { FormSugestaoTema } from "@/components/roda/FormSugestaoTema";
 import { rodaConfig } from "@/data/roda/config";
 import { getEdicao } from "@/data/roda/edicoes";
 import { useRodaEventState } from "@/hooks/useRodaEventState";
 
-const EVENTO_SLUG = "holdings-aluguel-reforma-tributaria";
+const EVENTO_SLUG = "imoveis-alugados-2027";
 
 const RodaHub = () => {
   const { encerrado, agora } = useRodaEventState();
@@ -30,16 +30,16 @@ const RodaHub = () => {
       : "https://schema.org/EventScheduled",
     location: { "@type": "VirtualLocation", url: `${rodaConfig.siteUrl}${path}` },
     organizer: { "@type": "Organization", name: "SMR Assessoria", url: rodaConfig.siteUrl },
-    performer: { "@type": "Person", name: "Dr. Luiz Otávio Benedito" },
+    performer: { "@type": "Person", name: "Dr. Leandro Jesuíno" },
   };
 
   return (
     <div className="roda-legado-page">
-      <Seo titulo={edicao.seoTitulo} descricao={edicao.seoDescricao} path={path} jsonLd={jsonLd} imagem={`${rodaConfig.siteUrl}/og/roda-holdings-aluguel.jpg`} />
+      <Seo titulo={edicao.seoTitulo} descricao={edicao.seoDescricao} path={path} jsonLd={jsonLd} imagem={`${rodaConfig.siteUrl}/og/roda-imoveis-alugados.jpg`} />
 
-      {edicao.dataISO ? <HoldingsHero id="proxima-edicao" encerrado={encerrado} dataISO={edicao.dataISO} /> : null}
+      {edicao.dataISO ? <AlugueisHero id="proxima-edicao" encerrado={encerrado} dataISO={edicao.dataISO} /> : null}
 
-      <HoldingsConteudo encerrado={encerrado} />
+      <AlugueisConteudo encerrado={encerrado} />
 
       <section id="edicoes" className="roda-section scroll-mt-24 bg-secondary">
         <div className="mx-auto max-w-7xl">

@@ -38,7 +38,7 @@ export function RodaMobileCTA() {
             evento: "next_event_interest",
           })
         }
-        className={`h-12 w-full font-semibold shadow-card ${["da-empresa-ao-legado", "fim-escala-6x1-na-pratica", "transacoes-oportunidades-tributarias", "holdings-aluguel-reforma-tributaria"].includes(proximaEdicao.slug) ? "rounded-sm bg-primary text-primary-foreground hover:bg-primary/90" : "rounded-full bg-gold text-gold-foreground hover:bg-gold/90"}`}
+        className={`h-12 w-full font-semibold shadow-card ${["da-empresa-ao-legado", "fim-escala-6x1-na-pratica", "transacoes-oportunidades-tributarias", "holdings-aluguel-reforma-tributaria", "imoveis-alugados-2027"].includes(proximaEdicao.slug) ? "rounded-sm bg-primary text-primary-foreground hover:bg-primary/90" : "rounded-full bg-gold text-gold-foreground hover:bg-gold/90"}`}
       >
         <Ticket className="w-5 h-5" />
         Garantir minha vaga

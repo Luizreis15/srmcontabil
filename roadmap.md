@@ -31,3 +31,6 @@
 - [x] Página da 8ª Roda "Holdings e aluguel" (19/11, 15h, Dr. Luiz Otávio Benedito) e 7ª edição movida ao acervo.
 - [x] Mini currículo do Dr. Luiz Otávio Benedito.
 - [ ] Links do YouTube da 6ª e 7ª edições — aguardando o cliente.
+
+- [x] 9ª Roda (03/12, Dr. Leandro + Sueli): página, FAQ, prévia de compartilhamento; 8ª no acervo.
+- [ ] Link do YouTube da 8ª edição — aguardando o cliente.

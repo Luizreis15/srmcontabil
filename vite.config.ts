@@ -26,6 +26,7 @@ export default defineConfig({
         rodaEscala: path.resolve(__dirname, "roda-de-conversa/fim-escala-6x1-na-pratica/index.html"),
         rodaTransacoes: path.resolve(__dirname, "roda-de-conversa/transacoes-oportunidades-tributarias/index.html"),
         rodaHoldings: path.resolve(__dirname, "roda-de-conversa/holdings-aluguel-reforma-tributaria/index.html"),
+        rodaAlugueis: path.resolve(__dirname, "roda-de-conversa/imoveis-alugados-2027/index.html"),
       },
     },
   },

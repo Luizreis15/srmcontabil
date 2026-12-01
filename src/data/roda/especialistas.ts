@@ -80,7 +80,7 @@ export const especialistas: Especialista[] = [
     site: "",
     linkedin: "",
     instagram: "",
-    edicoes: ["gestao-trabalhista", "escala-6x1-reducao-jornada"],
+    edicoes: ["gestao-trabalhista", "escala-6x1-reducao-jornada", "imoveis-alugados-2027"],
     seoTitulo: "Dr. Leandro Jesuíno | Especialistas da Roda de Conversa SMR",
     seoDescricao:
       "Advogado empresarial trabalhista, convidado da Roda de Conversa SMR sobre gestão trabalhista estratégica e proteção para empresas.",

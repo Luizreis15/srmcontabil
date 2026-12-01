@@ -3,6 +3,7 @@ import retratos from "@/assets/roda-legado-retratos-limpos.png";
 import giuliano from "@/assets/roda-giuliano.png";
 import daniela from "@/assets/roda-daniela.png";
 import luiz from "@/assets/roda-luiz.png";
+import dupla from "@/assets/roda-alugueis-dupla.jpg";
 
 
 export const edicoes: Edicao[] = [
@@ -339,7 +340,7 @@ export const edicoes: Edicao[] = [
     horario: "15h",
     formato: "Online",
     plataforma: "Transmissão online",
-    status: "inscricoes-abertas",
+    status: "realizado",
     participantes: null,
     imagemCapa: luiz,
     thumbnail: null,
@@ -366,11 +367,52 @@ export const edicoes: Edicao[] = [
     seoDescricao: "19/11, quinta, às 15h, online e gratuito: o Dr. Luiz Otávio Benedito explica o que muda para holdings e aluguéis com a Reforma Tributária.",
     publicadoEm: null,
   },
+  {
+    titulo: "Tenho imóveis alugados! O que preciso saber e fazer em 2027?",
+    slug: "imoveis-alugados-2027",
+    numero: 9,
+    tema: "Imóveis alugados e a Reforma Tributária",
+    resumo: "Entenda os impactos da Reforma Tributária sobre os aluguéis, quais cuidados você precisa tomar e como preparar seu patrimônio para as novas regras.",
+    descricao: "Roda de Conversa SMR com o Dr. Leandro Jesuíno e a anfitriã Sueli Rocha sobre os impactos da Reforma Tributária nos aluguéis e o que fazer em 2027.",
+    dataISO: "2026-12-03T16:00:00-03:00",
+    horario: "16h",
+    formato: "Online",
+    plataforma: "Transmissão online",
+    status: "inscricoes-abertas",
+    participantes: null,
+    imagemCapa: dupla,
+    thumbnail: null,
+    youtubeId: "",
+    statusVideo: "em-preparacao",
+    linkInscricao: "",
+    typeformAvaliacao: "",
+    aprendizados: [
+      { titulo: "Impactos nos aluguéis", descricao: "O que a Reforma Tributária muda para quem recebe aluguel." },
+      { titulo: "Cuidados necessários", descricao: "O que observar antes das novas regras." },
+      { titulo: "Preparar o patrimônio", descricao: "Como se organizar para 2027." },
+    ],
+    perguntasFrequentes: [
+      { pergunta: "A participação é gratuita?", resposta: "Sim. A Roda de Conversa SMR é gratuita; basta fazer a inscrição." },
+      { pergunta: "Quando e onde acontece?", resposta: "Quinta-feira, 3 de dezembro, às 16h, 100% online. Após a inscrição, você recebe as informações de acesso." },
+      { pergunta: "Preciso ter empresa para participar?", resposta: "Não. A conversa é para quem possui imóveis alugados, seja como pessoa física ou por meio de uma empresa." },
+      { pergunta: "Tenho só um imóvel alugado. Vale a pena?", resposta: "Sim. O encontro é para quem possui imóveis alugados e quer entender o que muda com as novas regras." },
+      { pergunta: "Posso tirar minhas dúvidas?", resposta: "Sim. A Roda de Conversa tem espaço para perguntas ao Dr. Leandro durante o encontro." },
+      { pergunta: "Haverá gravação?", resposta: "Quando a gravação for publicada, ela ficará disponível no acervo da Roda de Conversa." },
+      { pergunta: "Posso convidar outras pessoas?", resposta: "Pode e deve. Compartilhe com quem também possui imóveis alugados; cada pessoa faz sua própria inscrição." },
+    ],
+    materiais: [],
+    convidados: ["leandro-jesuino"],
+    categoria: "Tributário",
+    tags: ["Aluguel", "Imóveis", "Reforma Tributária"],
+    seoTitulo: "Tenho imóveis alugados! | 9ª Roda de Conversa SMR",
+    seoDescricao: "03/12, quinta, às 16h, online e gratuito: o Dr. Leandro Jesuíno explica o que muda nos aluguéis com a Reforma Tributária e o que fazer em 2027.",
+    publicadoEm: null,
+  },
 ];
 
 // Sem horário de término divulgado: o encontro passa ao acervo no dia seguinte.
-export const RODA_EVENTO_FIM_ISO = "2026-11-20T00:00:00-03:00";
-const edicaoAtualSlug = "holdings-aluguel-reforma-tributaria";
+export const RODA_EVENTO_FIM_ISO = "2026-12-04T00:00:00-03:00";
+const edicaoAtualSlug = "imoveis-alugados-2027";
 
 export const rodaEventoEncerrado = (agora = Date.now()) =>
   agora >= new Date(RODA_EVENTO_FIM_ISO).getTime();
