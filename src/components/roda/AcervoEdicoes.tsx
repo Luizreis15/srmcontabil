@@ -12,6 +12,12 @@ import { useRodaEventState } from "@/hooks/useRodaEventState";
 
 const TODOS = "Todos";
 
+const focoRetratos: Record<string, string> = {
+  "maria-fiorini": "50% 12%",
+  "giuliano-di-ramo": "50% 8%",
+  "luiz-otavio-benedito": "50% 18%",
+};
+
 export function AcervoEdicoes() {
   const { edicoesRealizadas: edicoesAtuais } = useRodaEventState();
   const [filtro, setFiltro] = useState(TODOS);
@@ -66,6 +72,7 @@ export function AcervoEdicoes() {
                       src={convidados[0].foto as string}
                       alt={`Foto de ${convidados[0].nome}`}
                       className="w-full h-full object-cover"
+                      style={{ objectPosition: focoRetratos[convidados[0].slug] }}
                       loading="lazy"
                       decoding="async"
                     />

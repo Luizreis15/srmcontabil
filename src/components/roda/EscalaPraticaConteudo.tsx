@@ -125,7 +125,7 @@ export function EscalaPraticaConteudo({ encerrado }: { encerrado: boolean }) {
         <div className="mx-auto grid max-w-6xl gap-8 lg:grid-cols-[0.9fr_1.1fr] lg:gap-14">
           <div>
             <p className="escala-eyebrow escala-eyebrow-light">{encerrado ? "Encontro realizado" : "Inscrições abertas"}</p>
-            <h2 className="escala-h2">{encerrado ? "A gravação está a caminho." : "Garanta sua vaga para 22 de outubro."}</h2>
+            <h2 className="escala-h2">{encerrado ? "Assista à gravação desta conversa." : "Garanta sua vaga para 22 de outubro."}</h2>
             <p className="mt-4 max-w-md opacity-80">Quinta-feira, às 16h. Online e gratuito, com espaço para perguntas ao Dr. Giuliano.</p>
           </div>
           <div className="escala-form-card">

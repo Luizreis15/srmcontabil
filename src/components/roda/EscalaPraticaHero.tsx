@@ -61,7 +61,12 @@ export function EscalaPraticaHero({
 
         <div className="escala-action" data-hero-action>
           {encerrado ? (
-            <p className="escala-finished">Encontro realizado · Gravação em preparação</p>
+            <Button asChild size="lg" className="escala-button">
+              <a href="#inscricao">
+                Assistir gravação
+                <ArrowDown className="h-4 w-4" aria-hidden="true" />
+              </a>
+            </Button>
           ) : (
             <Button asChild size="lg" className="escala-button">
               <a href="#inscricao">
